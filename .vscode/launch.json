@@ -1,0 +1,231 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "AlphaNumSpl",
+            "request": "launch",
+            "mainClass": "First/myprjct.AlphaNumSpl",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "Alphabet",
+            "request": "launch",
+            "mainClass": "First/myprjct.Alphabet",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "AmstrongNum",
+            "request": "launch",
+            "mainClass": "First/myprjct.AmstrongNum",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "CountDigit",
+            "request": "launch",
+            "mainClass": "First/myprjct.CountDigit",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "DataType",
+            "request": "launch",
+            "mainClass": "First/myprjct.DataType",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "Date",
+            "request": "launch",
+            "mainClass": "First/myprjct.Date",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "Day",
+            "request": "launch",
+            "mainClass": "First/myprjct.Day",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "DiamondStarPattern",
+            "request": "launch",
+            "mainClass": "First/myprjct.DiamondStarPattern",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "HalfDiamondStarPattern",
+            "request": "launch",
+            "mainClass": "First/myprjct.HalfDiamondStarPattern",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "HalfDiamondStarPatternInverted",
+            "request": "launch",
+            "mainClass": "First/myprjct.HalfDiamondStarPatternInverted",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "HollowPyramidStarPattern",
+            "request": "launch",
+            "mainClass": "First/myprjct.HollowPyramidStarPattern",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "HollowRectanglePattern",
+            "request": "launch",
+            "mainClass": "First/myprjct.HollowRectanglePattern",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "HollowSquarePattern",
+            "request": "launch",
+            "mainClass": "First/myprjct.HollowSquarePattern",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "IpOp",
+            "request": "launch",
+            "mainClass": "First/myprjct.IpOp",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "LeapYr",
+            "request": "launch",
+            "mainClass": "First/myprjct.LeapYr",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "Max",
+            "request": "launch",
+            "mainClass": "First/myprjct.Max",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "MaxIfElse",
+            "request": "launch",
+            "mainClass": "First/myprjct.MaxIfElse",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "MirroredRhombusStarPattern",
+            "request": "launch",
+            "mainClass": "First/myprjct.MirroredRhombusStarPattern",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "OddEven",
+            "request": "launch",
+            "mainClass": "First/myprjct.OddEven",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "PNZ",
+            "request": "launch",
+            "mainClass": "First/myprjct.PNZ",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "Palindrome",
+            "request": "launch",
+            "mainClass": "First/myprjct.Palindrome",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "ParallelogramStarPattern",
+            "request": "launch",
+            "mainClass": "First/myprjct.ParallelogramStarPattern",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "ReverseNum",
+            "request": "launch",
+            "mainClass": "First/myprjct.ReverseNum",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "RhombusStarPattern",
+            "request": "launch",
+            "mainClass": "First/myprjct.RhombusStarPattern",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "SimplePatterns",
+            "request": "launch",
+            "mainClass": "First/myprjct.SimplePatterns",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "SumOfDigits",
+            "request": "launch",
+            "mainClass": "First/myprjct.SumOfDigits",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "SwapWithTemp",
+            "request": "launch",
+            "mainClass": "First/myprjct.SwapWithTemp",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "SwapWithoutTemp",
+            "request": "launch",
+            "mainClass": "First/myprjct.SwapWithoutTemp",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "Triangle",
+            "request": "launch",
+            "mainClass": "First/myprjct.Triangle",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "loop",
+            "request": "launch",
+            "mainClass": "First/myprjct.loop",
+            "projectName": "JavaBasics"
+        },
+        {
+            "type": "java",
+            "name": "loop_practice",
+            "request": "launch",
+            "mainClass": "First/myprjct.loop_practice",
+            "projectName": "JavaBasics"
+        }
+    ]
+}
