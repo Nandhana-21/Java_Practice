@@ -1,8 +1,7 @@
 package myprjct;
 //An Armstrong Number is a number whose sum of each digit raised to the power of the number of digits equals the original number.
 //Example: 153
-//Number of digits = 3
-//(1^3 + 5^3 + 3^3)
+//Number of digits = 3 (1^3 + 5^3 + 3^3)
 //(1 + 125 + 27 = 153) So, 153 is an Armstrong Number.
 public class AmstrongNum {
 
