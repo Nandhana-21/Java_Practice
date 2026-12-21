@@ -5,8 +5,8 @@ public class DiagonalSum{
         int sum = 0;
 
         for (int i = 0; i < n; i++) {
-            sum += mat[i][i];           
-            sum += mat[i][n - 1 - i];   
+            sum += mat[i][i];   //first diagonal left to right        
+            sum += mat[i][n - 1 - i];   //second diagonal right to left
         }
 
         
